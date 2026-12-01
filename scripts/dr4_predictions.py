@@ -134,6 +134,16 @@ def main() -> None:
                            cases=(("H1 planet, 1 M_J", 1 * MJUP), ("H1 planet, 13 M_J", 13 * MJUP),
                                   ("H2 brown dwarf, 50 M_J", 50 * MJUP), ("H3 M dwarf, 0.1 M_sun", 0.10),
                                   ("H3 M dwarf, 0.2 M_sun", 0.20)))
+    # --- TOI-3192.01 = TIC 336613507 (added 2026-12-01, before DR4): Gaia DR3 5858248362883968512,
+    # G = 13.284, plx 1.1489 mas, G_RVS 12.55; TIC M1 = 1.56 M_sun, R1 = 1.51 R_sun, Teff 7057 K.
+    # Transit P = 2.235033 d, depth 2.09%, 22.6 R_E. In Gaia DR3 vari_eclipsing_binary (alias period).
+    # DR3 RV: error 5.99 km/s, 18 transits (G_RVS > 12: combined-spectrum error, so the per-epoch
+    # scatter below is approximate).
+    rows += candidate_rows(sl, ms, "TIC 336613507", g=13.284, plx=1.1489, m1=1.56, ra=196.373985,
+                           dec=-66.385164, periods=(2.235033,), rv_err=5.993, rv_n=18,
+                           cases=(("H1 planet, 1 M_J", 1 * MJUP), ("H1 planet, 13 M_J", 13 * MJUP),
+                                  ("H2 brown dwarf, 50 M_J", 50 * MJUP), ("H3 M dwarf, 0.1 M_sun", 0.10),
+                                  ("H3 M dwarf, 0.2 M_sun", 0.20)))
     # --- Eclipsing binaries from the duo-transits K2 work (added 2026-10-12, before DR4).
     # TIC 184895645 = EPIC 211892898: red giant (APO-K2 M1 = 1.11, R1 = 6.82 R_sun, as reported by
     # the duo-transits reviewer) + dark-ish dwarf; DR3 SB1 P = 72.534 d, e = 0.480, K1 = 22.75 km/s.

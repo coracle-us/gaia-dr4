@@ -202,6 +202,60 @@ Numbers come from `scripts/dr4_predictions.py` and `results/dr4_predictions.csv`
    - If the RV fit is single-lined (blended), K and ω are not physical; the double-lined products decide.
    - The Keplerian fit's e should be ≥ 0.58 if the RVs track the primary.
 
+## TIC 336613507 (TOI-3192.01): added 2026-12-01, before DR4
+
+**Why:** Gaia DR3 lists this TESS planet candidate in `vari_eclipsing_binary`. It came up in the DR3 baseline pull (`dr3-baseline` branch, 2026-12-01), so we check here whether it is an eclipsing-binary impostor.
+
+**System**
+- **Gaia DR3 5858248362883968512:** G = 13.28, G_RVS = 12.55, parallax 1.149 mas (870 pc).
+- **Astrometry is clean:** RUWE 0.95, astrometric_excess_noise 0, ipd_frac_multi_peak 0, non_single_star 0.
+- **Host:** TIC M1 = 1.56 M☉, R1 = 1.51 R☉, Teff 7057 K.
+- **Transit (TOI table, 2026-10-30):**
+  - P = 2.235033 ± 0.000006 d, T0 = BJD_TDB 2459356.6909 ± 0.0011;
+  - depth 2.09%, duration 3.10 h;
+  - Rp = 22.6 R⊕ (≈ 2.0 R_J).
+- **TFOP status:** still PC after five SG1 light curves (2022–2026, including MUSCAT4 in four bands). SOAR speckle: no companion, Δ = 3.3 mag at 1″. No spectroscopy on ExoFOP.
+
+**What Gaia DR3 already shows**
+- **The "eclipsing binary" label is not by itself evidence for a stellar companion:**
+  - the table holds any periodic dips;
+  - the classifier score is 0.055;
+  - Gaia's period, 1.676 d, is an alias: its frequency is 4/3 of the TESS frequency, within the error;
+  - the 4.7% fitted depth is a two-Gaussian fit at that alias.
+- **The dips are on the target:**
+  - Gaia DR3 epoch photometry (AIP mirror; 49 usable G epochs, 2014–2017, after 8 rejected by the variability pipeline) folded on the TESS ephemeris puts the 5 faintest epochs within ±1.4 h of transit centre, 881 cycles before T0. The ephemeris uncertainty there is 0.13 h.
+  - The in-transit mean depth is 2.50 ± 0.12% in G, against 2.09% in TESS; dilution in TESS's 21″ pixels or limb darkening can explain the difference.
+  - Gaia neighbours within 8″ are ≥ 6.8″ away and ≥ 4.8 mag fainter, so a nearby-EB blend is unlikely.
+- **Secondary eclipse: inconclusive.**
+  - One epoch at phase 0.4998 is 0.78% low. That is 2.9σ against the 0.27% out-of-transit scatter; the formal errors are 0.08%, so the star or the photometry adds scatter.
+  - An equally low epoch sits at phase 0.30.
+  - A planet (< 0.03%) and an M-dwarf companion (≈ 0.05% in G) both predict far less, so this point is most likely noise.
+
+**DR4 sensitivity at P = 2.235 d** (`scripts/dr4_predictions.py` → `results/dr4_predictions.csv`; edge-on, circular)
+
+| Companion | a0 | K1 |
+|---|---|---|
+| 1 M_J planet | 0.03 µas | 0.12 km/s |
+| 13 M_J | 0.35 µas | 1.5 km/s |
+| 50 M_J brown dwarf | 1.3 µas | 5.7 km/s |
+| 0.1 M☉ M dwarf | 2.7 µas | 11.6 km/s |
+| 0.2 M☉ M dwarf | 5.3 µas | 22.3 km/s |
+
+- **Astrometry cannot detect any of these.** The "50%-completeness mass" row in the CSV sits at the solver's 5000 M_J cap and means "undetectable".
+- **Epoch-RV limit:** the 3σ K limit is 14.3 km/s, i.e. 131 M_J (0.125 M☉).
+  - This assumes a per-epoch scatter of ≈ 20 km/s from the DR3 error (5.99 km/s, 18 transits) and twice the DR3 number of epochs.
+  - At G_RVS > 12 the DR3 error comes from the combined spectrum, so this scatter is approximate. For a 7000 K star it may be worse.
+
+**Predictions**
+1. **Planet or brown dwarf (≲ 100 M_J):** no epoch-RV signal at 2.235 d (`named_rv.csv` K consistent with 0). DR4 then excludes ≳ 0.13 M☉ but cannot separate a planet from a brown dwarf or the lowest-mass stars.
+2. **~0.2 M☉ M dwarf (Rp ≈ 2 R_J fits one):**
+   - K ≈ 22 km/s at 2.235 d;
+   - the fitted conjunction falls at the transit epochs: `t0_offset_d` ≈ 0, and the RV crosses the systemic velocity going from redshift to blueshift at T0;
+   - this would make TOI-3192.01 an eclipsing-binary impostor.
+3. **Equal-eclipse binary at 2P = 4.470 d** (also fitted): a double-lined DR4 signature (`fraction_double_lined` > 0) or K of tens of km/s at 4.47 d. The TESS and Gaia depths make this unlikely.
+4. **Astrometry:** no orbit in any case (a0 ≤ 5 µas). An astrometric detection would point to something else, such as a wide companion.
+5. **Our expectation:** most likely a null RV result, leaving the planet hypothesis open but excluding a ≳ 0.13 M☉ companion. This is less certain than for the other named targets because the per-epoch RV precision for a hot star at G_RVS 12.5 is poorly known.
+
 ## Outcomes (to be added after 2 Dec 2026)
 
 *(empty until DR4)*

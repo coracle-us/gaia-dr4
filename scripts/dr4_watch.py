@@ -46,6 +46,39 @@ def stamp() -> str:
     return utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def parse_tap_tables(body: str, content_type: str = ""):
+    """Table names from a TAP CSV reply to `select table_name ...`, or (None, reason) when the reply
+    is not one. While the archive is offline for a release ESA serves an HTML placeholder page with
+    HTTP 200 on the TAP URLs; its lines must not be read as table names."""
+    lines = [x.strip() for x in body.splitlines() if x.strip()]
+    if "<VOTABLE" in body[:2000].upper():           # some TAP services ignore FORMAT=csv
+        return _votable_tables(body)
+    if "html" in content_type.lower() or (lines and lines[0].lstrip().startswith("<")):
+        return None, f"non-TAP reply ({content_type or 'html'}): archive placeholder page?"
+    if not lines or lines[0].strip('"').lower() != "table_name":
+        return None, f"unexpected TAP reply ({content_type}): {body[:120]!r}"
+    names = [x.strip('"') for x in lines[1:]]
+    if any(" " in n or "<" in n for n in names):
+        return None, f"unexpected TAP rows: {names[:3]}"
+    return sorted(names), None
+
+
+def _votable_tables(body: str):
+    import io
+    from astropy.io.votable import parse
+    try:
+        vot = parse(io.BytesIO(body.encode()))
+        status = [i.value for r in vot.resources for i in r.infos if i.name == "QUERY_STATUS"]
+        if status and status[0] != "OK":
+            return None, f"TAP error: {status}"
+        table = vot.get_first_table().to_table()
+    except Exception as err:
+        return None, f"unreadable VOTable reply: {type(err).__name__}: {err}"
+    if "table_name" not in table.colnames:
+        return None, f"VOTable reply without table_name: {table.colnames}"
+    return sorted(str(x).strip() for x in table["table_name"]), None
+
+
 def alive(pid) -> bool:
     if not pid:
         return False
@@ -137,10 +170,10 @@ class Watch:
             dict(REQUEST="doQuery", LANG="ADQL", FORMAT="csv", QUERY=q))
         try:
             with urllib.request.urlopen(url, timeout=90) as r:
-                rows = r.read().decode().splitlines()[1:]
+                body, ctype = r.read().decode(errors="replace"), r.headers.get("Content-Type", "")
         except Exception as err:
             return None, f"{type(err).__name__}: {err}"
-        return sorted(x.strip().strip('"') for x in rows if x.strip()), None
+        return parse_tap_tables(body, ctype)
 
     def check_config_tables(self, tables):
         want = set(self.cfg.get("dpac_tables", [])) | set(self.cfg["control"]["nss_tables"])

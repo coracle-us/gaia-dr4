@@ -61,7 +61,7 @@ class ZipCacheSource:
 
 class DataLinkSource:
     def __init__(self, data_release: str, raw_dir: Path, retrieval_type: str = "EPOCH_ASTROMETRY",
-                 data_structure: str = "RAW", batch_size: int = 100, retries: int = 5,
+                 data_structure: str = "DATAMODEL_GAIA", batch_size: int = 100, retries: int = 5,
                  backoff_s: float = 60.0, client=None):
         self.data_release, self.retrieval_type = data_release, retrieval_type
         self.data_structure, self.batch_size = data_structure, batch_size

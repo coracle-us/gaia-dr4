@@ -65,7 +65,7 @@ Check the following on the DR4 archive pages and the DR4 documentation, then edi
 
 | Setting in `config/release_day.json` | Check |
 |---|---|
-| `data_release` | The exact release string DataLink expects (e.g. `"Gaia DR4"`). Test with one source: `Gaia.load_data(ids=[<id>], data_release=..., retrieval_type="EPOCH_ASTROMETRY", data_structure="RAW")`. |
+| `data_release` | The exact release string DataLink expects (e.g. `"Gaia DR4"`). Test with one source: `Gaia.load_data(ids=[<id>], data_release=..., retrieval_type="EPOCH_ASTROMETRY", data_structure="DATAMODEL_GAIA")` (ESA retired "RAW" at release: HTTP 500). |
 | `retrieval_type`, `rv_retrieval_type` | `EPOCH_ASTROMETRY`, `EPOCH_PARAMETERS_RVS_SINGLE` (draft data model). |
 | `dpac_tables`, `control.gaia_source_table`, `control.nss_tables` | DR4 TAP schema and table names (`gaiadr4.*`?). |
 | `rv_summary` | The TAP table and columns holding the DR4 SB2 indicator (draft data model: `all_source_rvs.has_epoch_rvs`, `fraction_double_lined`). This feeds the twin-impostor check and prediction H2 for TIC 147035057. |

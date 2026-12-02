@@ -3,7 +3,7 @@
   "data_release": "Gaia DR4",
   "retrieval_type": "EPOCH_ASTROMETRY",
   "data_structure": "DATAMODEL_GAIA",
-  "batch_size": 100,
+  "batch_size": 20,
   "retries": 6,
   "backoff_s": 60,
   "dr4_source_id": "same_as_dr3",

@@ -59,7 +59,8 @@
       600
     ],
     "probe_failures_before_alert": 12,
-    "max_launches": 6,
+    "max_launches": 10,
+    "stall_minutes": 60,
     "max_missing_frac": 0.05,
     "keep_awake_hours": 72,
     "state_dir": "results/dr4_watch",

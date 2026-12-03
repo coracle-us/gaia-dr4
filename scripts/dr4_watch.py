@@ -318,6 +318,8 @@ class Watch:
                                          f"{d.get('n_jobs', '?')}")
                 except json.JSONDecodeError:
                     pass
+                else:
+                    self.check_stall(d.get("stage"))
             return
         summ_path = self.out / "run_summary.json"
         started = dt.datetime.fromisoformat(self.s["main_started"].replace("Z", "+00:00")).timestamp()
@@ -352,6 +354,22 @@ class Watch:
             cmd += ["--main-args", self.args.main_args]
         self.s["post_pid"] = self.spawn(cmd, "post.log")
         self.log(f"post-run chain launched (pid {self.s['post_pid']})", stage="post_running")
+
+    def check_stall(self, stage):
+        """A DataLink read can hang forever on a dead connection (2 Dec: 5 h at 0% CPU). During the
+        fetch stage, kill the main run when no file in the epoch cache has changed for
+        stall_minutes; the next tick relaunches it, which resumes from the manifest."""
+        if stage != "fetch":
+            return
+        stall_s = 60 * float(self.ac.get("stall_minutes", 60))
+        cache = ROOT / self.ac["raw_dir"] / "epoch_astrometry"
+        started = dt.datetime.fromisoformat(self.s["main_started"].replace("Z", "+00:00")).timestamp()
+        last = max([started] + [f.stat().st_mtime for f in cache.glob("*") if f.is_file()])
+        idle = dt.datetime.now(dt.timezone.utc).timestamp() - last
+        if idle > stall_s:
+            self.log(f"main run stalled: no download progress for {idle / 60:.0f} min; "
+                     f"stopping pid {self.s['main_pid']} (next tick relaunches)")
+            os.kill(int(self.s["main_pid"]), 15)
 
     def watch_post(self):
         if alive(self.s.get("post_pid")):

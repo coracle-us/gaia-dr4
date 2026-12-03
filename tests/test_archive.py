@@ -74,6 +74,17 @@ def test_zip_cache_source_reads_raw_downloads(scanlaw, tmp_path):
     assert sorted(tables) == [21, 22]                              # 99 never downloaded
 
 
+def test_zip_cache_source_skips_truncated_zip(scanlaw, tmp_path):
+    src = DataLinkSource(data_release="Gaia DR4", raw_dir=tmp_path, batch_size=5,
+                         retries=1, backoff_s=0, client=StubGaia(scanlaw))
+    src.fetch([21, 22])
+    good = next(tmp_path.glob("*.zip")).read_bytes()
+    (tmp_path / "datalink_output_cut.zip").write_bytes(good[: len(good) // 3])   # aborted download
+    with pytest.warns(UserWarning, match="unreadable zip datalink_output_cut.zip"):
+        tables = ZipCacheSource(tmp_path).fetch([21, 22])
+    assert sorted(tables) == [21, 22]
+
+
 def test_simulated_source_writes_dr4_files_and_injects(scanlaw, tmp_path):
     import pandas as pd
     hosts = pd.DataFrame(dict(source_id=[1, 2], ra=[50.0, 250.0], dec=[10.0, -40.0],

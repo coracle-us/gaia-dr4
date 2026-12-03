@@ -52,10 +52,13 @@ class ZipCacheSource:
         want = {int(s) for s in source_ids}
         tables = []
         for zpath in sorted(self.raw_dir.glob("*.zip")):
-            with zipfile.ZipFile(zpath) as z:
-                for name in z.namelist():
-                    if name.lower().endswith((".xml", ".vot")):
-                        tables.append((name, parse_single_table(io.BytesIO(z.read(name))).to_table()))
+            try:                    # a download cut off mid-stream leaves a truncated zip behind
+                with zipfile.ZipFile(zpath) as z:
+                    for name in z.namelist():
+                        if name.lower().endswith((".xml", ".vot")):
+                            tables.append((name, parse_single_table(io.BytesIO(z.read(name))).to_table()))
+            except zipfile.BadZipFile as err:
+                warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
         return {k: v for k, v in _split_by_source(tables).items() if k in want}
 
 

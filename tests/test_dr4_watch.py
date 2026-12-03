@@ -46,3 +46,38 @@ def test_votable_reply():
     assert err is None and tables == ["gaiadr4.epoch_astrometry", "gaiadr4.gaia_source"]
     bad = VOTABLE.replace('value="OK"', 'value="ERROR"')
     assert parse_tap_tables(bad, "application/xml")[0] is None
+
+
+def _stall_watch(tmp_path, monkeypatch, age_min):
+    import os
+    import time
+
+    import dr4_watch
+    monkeypatch.setattr(dr4_watch, "ROOT", tmp_path)
+    cache = tmp_path / "raw" / "epoch_astrometry"
+    cache.mkdir(parents=True)
+    f = cache / "manifest.json"
+    f.write_text("{}")
+    t = time.time() - 60 * age_min
+    os.utime(f, (t, t))
+    w = dr4_watch.Watch.__new__(dr4_watch.Watch)
+    w.ac = {"raw_dir": "raw", "stall_minutes": 60}
+    w.s = {"main_started": "2026-12-01T00:00:00Z", "main_pid": 424242}
+    killed, logs = [], []
+    w.log = lambda msg, **kw: logs.append(msg)
+    monkeypatch.setattr(dr4_watch.os, "kill", lambda pid, sig: killed.append((pid, sig)))
+    return w, killed, logs
+
+
+def test_stall_watchdog_kills_idle_fetch(tmp_path, monkeypatch):
+    w, killed, logs = _stall_watch(tmp_path, monkeypatch, age_min=90)
+    w.check_stall("fetch")
+    assert killed == [(424242, 15)] and "stalled" in logs[0]
+
+
+def test_stall_watchdog_leaves_active_or_fitting_runs(tmp_path, monkeypatch):
+    w, killed, _ = _stall_watch(tmp_path, monkeypatch, age_min=10)
+    w.check_stall("fetch")                       # recent download progress
+    w2, killed2, _ = _stall_watch(tmp_path / "b", monkeypatch, age_min=500)
+    w2.check_stall("fit")                        # fitting writes no cache files
+    assert killed == [] and killed2 == []

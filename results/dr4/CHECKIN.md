@@ -207,3 +207,20 @@ Epoch-RV rows in `named_rv.csv` all have n = 0 (RVs not fetched), so the RV side
 2. DPAC column name (`solution_type` vs `nss_solution_type`) so `results.csv` carries `dpac_solutions`: code change, Jon's call.
 3. Epoch RVs and the SB2 indicator: fetch when ESA recovers, then re-run `--source cache`.
 4. `results/dr4/manual_vetting.csv` does not exist yet; no manual decisions recorded.
+
+## Update 2026-12-03 08:15 ET (13:15 UTC), scheduled check-in
+
+- Run unchanged since the 06:18 section: `results/dr4/results.csv` and `run_summary.json` are still the 05:28 ET files (760 fitted, 27 without epoch data, 0 errors; 36 orbit, 40 acceleration, 684 none). The candidate lists and vetting to-dos above stand as written. Nothing here is a detection.
+- Watcher: stage `done`, heartbeat 13:15:56 UTC (`results/dr4_watch/heartbeat.txt`). Attention items unchanged: 27 hosts without epoch data after 5 launches; post-run step `calibrate_null_real` failed (`results/dr4_watch/post.log`, TAP `Error 429`).
+- (a) Thresholds: `results/thresholds_real.csv` still does not exist, so there is no comparison with `results/thresholds.csv`. No thresholds were changed.
+- Real-data null re-run (pid 21715, `scripts/calibrate_null_real.py --k 5 --procs 8`, `results/dr4_overnight/calibrate_null_real.log`) is alive, 2 h 40 min elapsed. The first five DataLink batches returned HTTP 500; since 11:11 UTC batches are being accepted. `data/raw/dr4/control_epoch_astrometry/manifest.json` lists 5 completed batches (20 sources each in the two inspected) against 990 control stars in `data/control_stars.csv`; 8 further batch attempts since 11:11 UTC are not in the manifest. At this rate the control fetch will not finish today.
+- Commits 53544ff and 6aab435 (08:02 ET) put the overnight code/config changes and this run's results on `dr4-autorun`. This check-in changed no code, config or thresholds.
+
+## Update 2026-12-03 10:16 ET (15:16 UTC), scheduled check-in
+
+- Run unchanged since the 06:18 section: `results/dr4/results.csv` and `run_summary.json` are still the 05:28 ET files (787 hosts, 760 fitted, 27 without epoch data, 0 errors; 36 orbit, 40 acceleration, 684 none). Candidate lists and vetting to-dos above stand as written. Nothing here is a detection.
+- Watcher: stage `done`, heartbeat 15:15:59 UTC (`results/dr4_watch/heartbeat.txt`), launchd firing. Attention items unchanged (`results/dr4_watch/state.json`): 27 hosts without epoch data after 5 launches; post-run step `calibrate_null_real` failed (TAP `Error 429`, `results/dr4_watch/post.log`).
+- (a) Thresholds: `results/thresholds_real.csv` still does not exist, so there is no comparison with `results/thresholds.csv`. No thresholds were changed.
+- Interim real-data null, from the other session (`results/dr4_overnight/MORNING_REPORT.md`, 09:10 ET section; `results/dr4_overnight/interim_null_controls.csv`, 100 controls): 0 of 100 cross a simulated threshold, but all 100 are bright (G 7.5–11.3), so the faint end is untested. Not a substitute for `thresholds_real.csv`.
+- The null re-run is no longer running: `results/dr4_overnight/calibrate_null_real.pid` reads "stopped Thu Dec 3 09:56:06 EST 2026 (logged-in browser fetch takes over)". Commit 52cad1b (09:10 ET) changed it to fetch controls in random order. Another session is active on this, so this check-in did not restart or duplicate it.
+- `results/dr4/manual_vetting.csv` still does not exist. This check-in changed no code, config or thresholds.

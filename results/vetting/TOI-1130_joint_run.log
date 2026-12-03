@@ -1,0 +1,69 @@
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261202T222008.145190.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+69 RVs; BJD 2458738.5-2458806.5; astrometry-only ML: P 953.2 d, e 0.38, lnL 348.99
+variant                                baseline
+n_rv                                         69
+rv_slope_free                          0.486036
+rv_slope_free_err                      0.022221
+lnl_rv_slope                        -168.467429
+lnl_rv_noslope                        -229.9393
+trend_significance_dlnl2             122.943742
+joint_period_d                       974.887822
+joint_e                                0.165092
+joint_a0_mas                           0.137993
+joint_inc_deg                         95.508574
+joint_omega_deg                      217.891094
+joint_Omega_deg                      169.321918
+joint_K_ms                             91.03706
+joint_mass_mj                          3.520078
+joint_slope_in_window                  0.488716
+joint_rv_jitters            HARPS=2.07;PFS=1.79
+rv_slope_model_jitters      HARPS=2.24;PFS=1.84
+lnl_astro_only                       348.985097
+lnl_joint_astro                      346.361075
+lnl_joint_rv                        -166.173291
+lnl_joint                            180.187784
+tension                                0.659769
+astro_cost                             5.248044
+rv_cost                               -4.588276 
+
+variant                                activity
+n_rv                                         69
+rv_slope_free                          0.508528
+rv_slope_free_err                      0.017759
+lnl_rv_slope                        -154.632184
+lnl_rv_noslope                      -228.761069
+trend_significance_dlnl2              148.25777
+joint_period_d                       948.904155
+joint_e                                     0.0
+joint_a0_mas                           0.128227
+joint_inc_deg                         95.537767
+joint_omega_deg                       67.791608
+joint_Omega_deg                      171.150833
+joint_K_ms                            85.691892
+joint_mass_mj                           3.32898
+joint_slope_in_window                  0.511438
+joint_rv_jitters            HARPS=1.12;PFS=1.52
+rv_slope_model_jitters      HARPS=1.17;PFS=1.59
+lnl_astro_only                       348.985097
+lnl_joint_astro                      345.941999
+lnl_joint_rv                        -153.593497
+lnl_joint                            192.348502
+tension                                4.008823
+astro_cost                             6.086196
+rv_cost                               -2.077374 
+
+joint posterior (baseline; acceptance 0.18; 6000 samples), 2.5/16/50/84/97.5%:
+  period_d       [893.074, 920.741, 959.414, 997.583, 1037.258]
+  e              [0.003, 0.024, 0.081, 0.153, 0.232]
+  a0_mas         [0.107, 0.118, 0.129, 0.141, 0.152]
+  inc_deg        [81.985, 89.879, 97.89, 106.264, 117.887]
+  omega_deg      [23.933, 93.366, 203.555, 261.966, 335.723]
+  Omega_deg      [153.102, 161.042, 171.178, 180.062, 189.727]
+  K_ms           [69.863, 76.618, 84.26, 93.112, 100.276]
+  mass_mj        [2.766, 3.049, 3.318, 3.615, 3.877]
+  slope_ms_day   [0.434, 0.46, 0.486, 0.509, 0.533]
+  min_dI_deg     [0.234, 1.499, 5.846, 13.896, 25.447]
+  jit_HARPS      [1.676, 2.07, 2.5, 3.142, 3.622]
+  jit_PFS        [1.167, 1.61, 2.165, 2.932, 3.94]
+published slope 0.495 +- 0.021; posterior slope within 2 sigma: 0.882

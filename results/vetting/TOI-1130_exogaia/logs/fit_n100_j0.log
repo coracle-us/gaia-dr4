@@ -1,0 +1,35 @@
+grid time 117.16307806968689 grid best chi2 843.1609090381869 param [ 8.24321765e-03  3.22373105e-02  1.70805265e+01  1.26931309e+01
+ -2.74193245e+01  9.24766359e+02  4.00000200e-01  4.40000120e-01
+  1.22005173e-01  1.72704306e+00  2.32772178e+00  2.94071776e+00]
+
+-------------------------
+Orbit fit (12 parameters)
+-------------------------
+
+Reduced chi^2: 1.722
+RUWE: 0.918
+
+Best-fit stellar track:
+   - RA offset (mas) = 0.003 +/- 0.013
+   - Dec offset (mas) = 0.033 +/- 0.024
+   - Parallax (mas) = 17.080 +/- 0.010
+   - mu in RA (mas/yr) = 12.692 +/- 0.007
+   - mu in Dec (mas/yr) = -27.417 +/- 0.005
+
+Best-fit orbit:
+   - Period (days) = 957.874 +/- 22.882
+   - Eccentricity = 0.367 +/- 0.123
+   - Relative time of periastron = 0.447 +/- 0.054
+   - Semi-major axis of photocenter (mas) = 0.126 +/- 0.009
+   - Inclination (deg) = 98.934 +/- 5.679
+   - Argument of periastron (deg) = 138.559 +/- 20.729
+   - PA of ascending node (deg) = 167.313 +/- 6.023
+
+Number of function evaluations: 17
+Number of Jacobian evaluations: 16
+
+Derived parameters:
+   - Relative semi-major axis (au) = 1.699
+   - Mass function (Msun) = 5.905e-08
+   - Companion mass (Msun) = 3.108e-03
+RESULT npts 100 jitter False chi2_single 1087.1071366028361 chi2_orbit 840.3923036379698 ndof 488 jitter None None

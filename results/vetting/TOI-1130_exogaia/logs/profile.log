@@ -1,0 +1,31 @@
+chi2_single 1087.1071366028361
+top local maxima of dchi2 vs P:
+  P=   965.3  dchi2=  246.6  e=0.35
+  P=    81.1  dchi2=  145.5  e=0.90
+  P=    88.6  dchi2=  136.0  e=0.90
+  P=    51.5  dchi2=  135.1  e=0.90
+  P=   229.6  dchi2=  133.5  e=0.90
+  P=   457.2  dchi2=  131.9  e=0.90
+  P=    99.6  dchi2=  130.2  e=0.90
+  P=  2772.9  dchi2=  125.0  e=0.90
+  P=  1498.4  dchi2=  125.0  e=0.90
+  P=  2038.3  dchi2=  124.3  e=0.90
+  P=   176.3  dchi2=  123.8  e=0.90
+  P=   499.2  dchi2=  116.3  e=0.90
+window 50-100: best P=81.1 dchi2=145.5
+window 100-300: best P=229.6 dchi2=133.5
+window 300-600: best P=457.2 dchi2=131.9
+window 600-1500: best P=965.3 dchi2=246.6
+window 1500-4000: best P=2772.9 dchi2=125.0
+start P=  965.3 -> P=  954.31 e=0.404 a0=0.1263 jit=0.0748 -2lnL=-691.04 ok=True
+start P=   81.1 -> P=   80.67 e=0.999 a0=2.9886 jit=0.0849 -2lnL=-635.36 ok=True
+start P=   88.6 -> P=   88.61 e=0.985 a0=0.4205 jit=0.0860 -2lnL=-629.72 ok=True
+start P=   51.5 -> P=   51.47 e=0.978 a0=0.1903 jit=0.0865 -2lnL=-628.06 ok=True
+start P=  229.6 -> P=  230.36 e=0.996 a0=0.8973 jit=0.0863 -2lnL=-624.25 ok=True
+start P=  457.2 -> P=  451.49 e=1.000 a0=4.1159 jit=0.0855 -2lnL=-631.85 ok=True
+start P=   99.6 -> P=   99.43 e=0.981 a0=0.3467 jit=0.0856 -2lnL=-634.40 ok=True
+start P= 2772.9 -> P=19566.72 e=1.000 a0=42.1675 jit=0.0868 -2lnL=-622.60 ok=True
+start P= 1498.4 -> P=  954.34 e=0.404 a0=0.1263 jit=0.0748 -2lnL=-691.04 ok=True
+start P= 2038.3 -> P=18704.19 e=1.000 a0=41.5271 jit=0.0868 -2lnL=-622.58 ok=True
+start P=  176.3 -> P=  176.64 e=0.990 a0=0.7209 jit=0.0870 -2lnL=-619.91 ok=True
+start P=  499.2 -> P=  518.03 e=1.000 a0=11.0009 jit=0.0875 -2lnL=-620.94 ok=True

@@ -1,0 +1,59 @@
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T103532.259338.zip file [astroquery.gaia.core]
+500 Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-446aa5ff-ef05-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_ASTROMETRY, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='BF9E3E4D204FDED3BE9C113F9ACACC7C', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T103732.756246.zip file [astroquery.gaia.core]
+500 Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-8c3fa0e2-ef05-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_ASTROMETRY, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='453ACE512CA577CC7A9D73FA344B48CE', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T104033.272806.zip file [astroquery.gaia.core]
+500 Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-f7d45fa2-ef05-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_ASTROMETRY, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='FE8EA66CAC8F86D6DDD29331798910AA', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T104533.763400.zip file [astroquery.gaia.core]
+500 Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-aaed613b-ef06-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_ASTROMETRY, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='6CC67C037EA8801A1C47C7465A85A490', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T105434.246081.zip file [astroquery.gaia.core]
+500 Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-ed1b6b61-ef07-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_ASTROMETRY, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='B2DE414B0A9C95BA0D0DFB61FF3D16D3', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T111134.766373.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T111911.493990.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T113438.578681.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T120200.471564.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T120806.519669.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T121515.331923.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T122417.184815.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T123748.323663.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T125358.892130.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T130912.621201.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T131753.103972.zip file [astroquery.gaia.core]
+503 Error 503:
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>503 Service Unavailable</title>
+</head><body>
+<h1>Service Unavailable</h1>
+<p>The server is temporarily unable to service your
+request due to maintenance downtime or capacity
+problems. Please try again later.</p>
+</body></html>
+
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T131953.648831.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T140020.524719.zip file [astroquery.gaia.core]

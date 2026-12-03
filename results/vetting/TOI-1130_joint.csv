@@ -1,0 +1,3 @@
+variant,n_rv,rv_slope_free,rv_slope_free_err,lnl_rv_slope,lnl_rv_noslope,trend_significance_dlnl2,joint_period_d,joint_e,joint_a0_mas,joint_inc_deg,joint_omega_deg,joint_Omega_deg,joint_K_ms,joint_mass_mj,joint_slope_in_window,joint_rv_jitters,rv_slope_model_jitters,lnl_astro_only,lnl_joint_astro,lnl_joint_rv,lnl_joint,tension,astro_cost,rv_cost
+baseline,69,0.48604,0.022221,-168.47,-229.94,122.94,974.89,0.16509,0.13799,95.509,217.89,169.32,91.037,3.5201,0.48872,HARPS=2.07;PFS=1.79,HARPS=2.24;PFS=1.84,348.99,346.36,-166.17,180.19,0.65977,5.248,-4.5883
+activity,69,0.50853,0.017759,-154.63,-228.76,148.26,948.9,5.1205e-10,0.12823,95.538,67.792,171.15,85.692,3.329,0.51144,HARPS=1.12;PFS=1.52,HARPS=1.17;PFS=1.59,348.99,345.94,-153.59,192.35,4.0088,6.0862,-2.0774

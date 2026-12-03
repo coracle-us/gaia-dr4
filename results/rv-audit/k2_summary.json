@@ -1,0 +1,31 @@
+{
+ "n_asoi": 8225,
+ "k1_dropped": 155,
+ "k1_reasons": {
+  "literature": 155,
+  "dpac_rv_fit": 93,
+  "dpac_flag": 33,
+  "confirmed": 12
+ },
+ "n_asoi_in_dpac_rv_tables": 93,
+ "k1_remaining": 8070,
+ "k2_matched_any_archive_all": 100,
+ "k2_matched_after_k1": 30,
+ "k2_matched_after_k1_by_archive": {
+  "HARPS_v2": 17,
+  "HARPS_v1": 4,
+  "HIRES": 8,
+  "CARMENES_DR1": 3
+ },
+ "k2_after_k1_with_dr4_orbit": 20,
+ "k2_after_k1_ge8_nights": 19,
+ "k2_pass": 13,
+ "k2_pass_by_archive": {
+  "HARPS_v2": 5,
+  "HARPS_v1": 2,
+  "HIRES": 5,
+  "CARMENES_DR1": 3
+ },
+ "k2_pass_ignoring_k1": 58,
+ "kill": true
+}

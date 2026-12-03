@@ -1,0 +1,38 @@
+
+===== 2026-12-03T10:33:38Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/dr4_watch.py --post --config /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/config/release_day.json --procs 16
+===== 2026-12-03T10:33:38Z calibrate_null_real: /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/calibrate_null_real.py --k 5 --procs 16 --config /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/config/release_day.json
+Traceback (most recent call last):
+  File "/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/scripts/calibrate_null_real.py", line 183, in <module>
+    main()
+    ~~~~^^
+  File "/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/scripts/calibrate_null_real.py", line 156, in main
+    ctl = drop_non_single(pd.read_csv(prepared), ccfg)
+  File "/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/scripts/calibrate_null_real.py", line 92, in drop_non_single
+    nss.append(Gaia.launch_job(f"select source_id from {table} where source_id in ({id_list})")
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/lib/python3.14/site-packages/astroquery/gaia/core.py", line 1104, in launch_job
+    return TapPlus.launch_job(self, query=query, name=name,
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              output_file=output_file,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                              upload_table_name=upload_table_name,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              format_with_results_compressed=('votable_gzip',))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/lib/python3.14/site-packages/astroquery/utils/tap/core.py", line 354, in launch_job
+    raise requests.exceptions.HTTPError(
+        taputils.parse_http_response_error(responseStr, response.status))
+requests.exceptions.HTTPError: Error 429:
+User (anonymous) has reached the maximum number of jobs allowed per user in the queue (50). Please wait until this queue gets released.
+===== 2026-12-03T10:33:40Z population_analysis: /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/population_analysis.py /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/results.csv --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4
+all, aligned                     n = 760, detected  2, effective N   35.8: f = 0.074 (+0.053 -0.036), 95% < 0.172
+all, isotropic                   n = 760, detected  2, effective N   48.8: f = 0.054 (+0.039 -0.026), 95% < 0.127
+hot (P_b < 10 d), aligned        n = 629, detected  1, effective N   28.4: f = 0.059 (+0.055 -0.034), 95% < 0.164
+hot (P_b < 10 d), isotropic      n = 629, detected  1, effective N   38.7: f = 0.043 (+0.041 -0.025), 95% < 0.121
+warm (P_b >= 10 d), aligned      n = 131, detected  1, effective N    7.4: f = 0.216 (+0.196 -0.123), 95% < 0.577
+warm (P_b >= 10 d), isotropic    n = 131, detected  1, effective N   10.1: f = 0.159 (+0.146 -0.091), 95% < 0.433
+===== 2026-12-03T10:33:41Z make_table: /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/make_table.py /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/results.csv --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/table
+wrote /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/table/detections.tex and /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/table/hosts.mrt
+===== 2026-12-03T10:33:41Z dashboard: /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/dashboard.py /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4
+05:33:42 wrote /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4/dashboard/index.html

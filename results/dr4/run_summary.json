@@ -1,0 +1,98 @@
+{
+ "source": "datalink",
+ "n_hosts": 787,
+ "n_fitted": 760,
+ "n_missing": 27,
+ "n_errors": 0,
+ "classifications": {
+  "none": 684,
+  "acceleration": 40,
+  "orbit": 36
+ },
+ "thresholds": {
+  "orbit": 42.57,
+  "acc7": 21.67,
+  "acc9": 27.08
+ },
+ "config": {
+  "_comment": "Release-day settings. VERIFY data_release and table names against the DR4 archive on 2 Dec 2026.",
+  "data_release": "Gaia DR4",
+  "retrieval_type": "EPOCH_ASTROMETRY",
+  "data_structure": "DATAMODEL_GAIA",
+  "batch_size": 20,
+  "retries": 6,
+  "backoff_s": 60,
+  "dr4_source_id": "same_as_dr3",
+  "model": "6p",
+  "fap_per_star": 0.0001,
+  "procs": 30,
+  "posterior": {
+   "n_walkers": 40,
+   "n_steps": 3000,
+   "burn": 1200
+  },
+  "thresholds_file": "results/thresholds.csv",
+  "control": {
+   "_comment": "Control stars for the real-data null; verify table names on release day.",
+   "gaia_source_table": "gaiadr4.gaia_source",
+   "nss_tables": [
+    "gaiadr4.nss_two_body_orbit",
+    "gaiadr4.nss_acceleration_astro"
+   ],
+   "candidate_adql": "SELECT source_id, ra, dec, phot_g_mean_mag, ruwe FROM {table} WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', {ra}, {dec}, {radius})) AND phot_g_mean_mag BETWEEN {gmin} AND {gmax} AND ruwe < {max_ruwe}",
+   "max_sep_deg": 3.0,
+   "max_dg": 0.5,
+   "max_ruwe": 1.1
+  },
+  "rv_retrieval_type": "EPOCH_PARAMETERS_RVS_SINGLE",
+  "rv_fetch": "cache",
+  "_rv_fetch_comment": "datalink | cache. cache (3 Dec 05:20 ET): ESA data server out of DB connections, every epoch-RV batch failing; vet with cached RVs, fetch later and re-run --source cache.",
+  "dpac_tables": [
+   "gaiadr4.nss_two_body_orbit",
+   "gaiadr4.nss_acceleration_astro",
+   "gaiadr4.nss_multiple_orbits",
+   "gaiadr4.nss_masses"
+  ],
+  "rv_summary": {
+   "_comment": "DR4 RV summary per source: SB2 indicator. Verify table/column names on release day.",
+   "table": "gaiadr4.all_source_rvs",
+   "columns": [
+    "source_id",
+    "has_epoch_rvs",
+    "fraction_double_lined"
+   ]
+  },
+  "autorun": {
+   "_comment": "scripts/dr4_watch.py (unattended release day). window_start_utc: polling starts; DR4 is expected ~11:00 UTC 2 Dec.",
+   "window_start_utc": "2026-12-02T00:00:00Z",
+   "tap_url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "schema": "gaiadr4",
+   "release_candidates": [
+    "Gaia DR4"
+   ],
+   "probe_source_id": 1457486023639239296,
+   "probe_mstar": 0.644,
+   "probe_period_d": [
+    550,
+    600
+   ],
+   "probe_failures_before_alert": 12,
+   "max_launches": 10,
+   "stall_minutes": 60,
+   "fit_stall_minutes": 60,
+   "max_missing_frac": 0.05,
+   "keep_awake_hours": 72,
+   "state_dir": "results/dr4_watch",
+   "out": "results/dr4",
+   "raw_dir": "data/raw/dr4"
+  }
+ },
+ "model": "6p",
+ "git_commit": "a6c0b5ea1f869a3ccdac53e8d200123dc53117d7",
+ "seconds": {
+  "fetch": 11.824544906616211,
+  "fit": 304.90212202072144,
+  "total": 319.23251700401306
+ },
+ "n_injected": 0
+}

@@ -1,0 +1,127 @@
+
+===== 2026-12-02T14:22:45Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4
+
+===== 2026-12-02T14:50:13Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:107: UserWarning: batch of 20 failed after 6 attempts: [Errno 54] Connection reset by peer
+  warnings.warn(f"batch of {len(batch)} failed after {self.retries} "
+
+===== 2026-12-03T03:23:30Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261202T222008.145190.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T032332.026928.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T032442.517470.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T033739.339577.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T035014.274017.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T040317.798081.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T040950.275039.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T042202.907771.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T043944.726288.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T044545.946675.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T051101.604908.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T051704.656979.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T052635.253610.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T053651.004192.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T054900.939843.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T060028.037713.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T060957.027583.zip file [astroquery.gaia.core]
+INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/epoch_astrometry/datalink_output_20261203T062015.504277.zip file [astroquery.gaia.core]
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-zqx2naod', '/mp-nqjpw76i', '/mp-j3wq7bg1', '/mp-ajx146kl', '/mp-t65zw287', '/mp-rskov05f'}
+  warnings.warn(
+
+===== 2026-12-03T07:43:35Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261202T222008.145190.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:110: UserWarning: batch of 20 failed after 6 attempts: Error 500:
+Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+
+Cannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-5fd96362-eefd-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH_PARAMETERS_RVS_SINGLE, compression: null), for user: UwsJobOwner{id='anonymous', name='null', mail='null', authUsername='null', authGroups=[], pseudo='anonymous', session='5CF90EAD3128D9C347DF1AECEC84C812', ip='96.230.207.37', roles=0, parameters=Owner parameters: 6},  due to: Code: -1, msg: Could not retrieve data from table dl_auxiliary_schema.join_tap_aux
+Source: Unable to create connection to database
+  warnings.warn(f"batch of {len(batch)} failed after {self.retries} "
+/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-9ossk0g7', '/mp-r5f6zdyg', '/mp-1nd_9sc_', '/mp-gy1lvq7h', '/mp-skn4ir73', '/mp-be05wqci'}
+  warnings.warn(
+
+===== 2026-12-03T10:23:38Z /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261202T222008.145190.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+WARNING: DPAC NSS cross-match failed: 'nss_solution_type'
+WARNING: DR4 RV summary (SB2 indicator) failed: Error 429:
+User (anonymous) has reached the maximum number of jobs allowed per user in the queue (50). Please wait until this queue gets released.
+{"source": "datalink", "n_hosts": 787, "n_fitted": 760, "n_missing": 27, "n_errors": 0, "classifications": {"none": 684, "acceleration": 40, "orbit": 36}, "seconds": {"fetch": 11.824544906616211, "fit": 304.90212202072144, "total": 319.23251700401306}}
+     hostname classification  dlnl2_orbit  period_yr     mass_mj  min_mutual_inc_deg                                                                                                       flags
+      NGTS-10          orbit        44.46       0.74    18416.72                3.10     twin_excluded_lit_rv;stellar_companion_check;stellar_mass;high_e_check;marginal;stability_not_confirmed
+   TOI-1937 A   acceleration        50.14        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     HAT-P-36   acceleration        33.10        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      HATS-24          orbit        79.06       2.96       16.78               14.26                                 impostor_not_excluded;brown_dwarf_mass;high_e_check;stability_not_confirmed
+     WASP-135          orbit        88.39       0.13      493.56                1.38                                      twin_excluded_lit_rv;stellar_mass;high_e_check;stability_not_confirmed
+      WASP-46   acceleration        27.49        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      Qatar-9   acceleration        64.19        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      WASP-64   acceleration        38.46        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      HATS-15          orbit        44.57       0.50  2118849.30                2.33    impostor_not_excluded;stellar_companion_check;stellar_mass;high_e_check;marginal;stability_not_confirmed
+     TOI-4034          orbit        48.97       0.13     1462.79                4.62                            impostor_not_excluded;stellar_mass;high_e_check;marginal;stability_not_confirmed
+     HAT-P-53          orbit        88.15       0.25      899.69                2.09                          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+       WASP-2          orbit        48.00       1.37       67.57                3.26 twin_excluded_lit_rv;stellar_companion_check;brown_dwarf_mass;high_e_check;marginal;stability_not_confirmed
+      HAT-P-7   acceleration        38.97        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      WASP-72          orbit        73.85       0.13      794.18               12.87             impostor_not_excluded;stellar_companion_check;stellar_mass;high_e_check;stability_not_confirmed
+   TOI-3523 A          orbit        61.44       0.25     8162.33                1.22             impostor_not_excluded;stellar_companion_check;stellar_mass;high_e_check;stability_not_confirmed
+     TOI-4504          orbit        87.15       0.13      241.57                3.56                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed
+       NGTS-8          orbit        52.70       0.25      153.10               23.77                                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed
+      Qatar-3          orbit        68.03       0.49     1708.92                0.38             impostor_not_excluded;stellar_companion_check;stellar_mass;high_e_check;stability_not_confirmed
+      WASP-81          orbit       179.11       3.39       72.23               16.94                                              impostor_not_excluded;brown_dwarf_mass;stability_not_confirmed
+     CoRoT-21   acceleration        18.44        NaN         NaN                 NaN                                                               impostor_not_excluded;stellar_companion_check
+      WASP-93   acceleration        48.24        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+   TOI-5688 A          orbit        85.88       0.13      448.81               24.72                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed
+       Gaia-1          orbit        83.19       0.13      654.98                2.51                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed
+      HATS-63   acceleration        27.48        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      WASP-10   acceleration        36.44        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     HAT-P-28   acceleration        16.52        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      HATS-26          orbit        69.33       0.26      366.02               47.98             impostor_not_excluded;stellar_companion_check;stellar_mass;high_e_check;stability_not_confirmed
+      WASP-53   acceleration        63.76        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      WASP-89          orbit        85.63       0.25      125.76                0.33                                                   twin_excluded_lit_rv;stellar_mass;stability_not_confirmed
+     TOI-2152          orbit        44.06       0.24      503.76                0.71                                impostor_not_excluded;stellar_mass;high_e_check;marginal;stability_confirmed
+      KELT-20   acceleration        61.45        NaN         NaN                 NaN                                                                twin_excluded_lit_rv;stellar_companion_check
+     TOI-2842   acceleration        17.98        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     TOI-4794          orbit        66.81       0.21      543.85                0.15                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed
+     TOI-4201   acceleration       132.86        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-2981          orbit        95.71       0.17     1610.67                7.11                                     impostor_not_excluded;stellar_mass;high_e_check;stability_not_confirmed
+   TOI-5386 A          orbit       162.38       0.25     1055.64               16.48                          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+  OGLE-TR-211          orbit       103.32       0.26    88438.50                0.10                              impostor_not_excluded;stellar_companion_check;stellar_mass;stability_confirmed
+      TOI-159          orbit        92.61       0.25      975.04                1.60                                     impostor_not_excluded;stellar_mass;high_e_check;stability_not_confirmed
+     TOI-6016   acceleration        27.84        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+   Kepler-723          orbit       160.04       0.26 12680578.85                1.69                          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-5232   acceleration        45.08        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+      HATS-41   acceleration        33.87        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     CoRoT-26          orbit       117.42       0.13        0.00                0.39                                       impostor_not_excluded;stellar_companion_check;stability_not_confirmed
+ BD-14 3065 A          orbit       331.48       2.81      449.66               51.73                          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+      WASP-34   acceleration        92.76        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-4377   acceleration        37.56        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     TOI-1408   acceleration       143.19        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-4492   acceleration        38.67        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      WASP-67   acceleration        39.11        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      HATS-22   acceleration        19.23        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      WASP-68   acceleration        94.33        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+    HD 118203   acceleration        72.10        NaN         NaN                 NaN                                                                twin_excluded_lit_rv;stellar_companion_check
+      TOI-559   acceleration       113.39        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     WASP-132   acceleration       117.80        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-1268   acceleration        33.84        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+       WASP-8   acceleration       125.95        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-1130          orbit        72.61       2.61        3.35                7.37                                                                twin_excluded_lit_rv;stability_not_confirmed
+     TOI-2158   acceleration        37.21        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      TOI-172   acceleration        29.94        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     TOI-5027   acceleration       119.82        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      TOI-892          orbit        49.10       0.26      102.19               19.74                                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed
+       K2-232   acceleration        39.89        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+      TOI-677   acceleration       154.62        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+     TOI-2202          orbit       137.12       0.13      373.53               10.36                           twin_excluded_lit_rv;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-3362   acceleration        75.35        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+     TOI-2295          orbit        60.32       2.81        5.91                0.56                                                                twin_excluded_lit_rv;stability_not_confirmed
+      KOI-319          orbit       105.05       0.26      437.11               20.55                                     impostor_not_excluded;stellar_mass;high_e_check;stability_not_confirmed
+      TOI-201   acceleration       194.70        NaN         NaN                 NaN                                                                twin_excluded_lit_rv;stellar_companion_check
+     TOI-2589          orbit        50.11       0.25      129.19                0.78                                          twin_excluded_lit_rv;stellar_mass;marginal;stability_not_confirmed
+     KOI-1257          orbit       137.59       0.26  6241798.99               16.27                          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-2537   acceleration        83.92        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+    Kepler-38          orbit        74.90       0.25      648.20               12.78                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed
+     TOI-6692   acceleration        38.53        NaN         NaN                 NaN                                                                                       impostor_not_excluded
+    Kepler-16          orbit       395.16       0.11      195.90                1.11                           twin_excluded_lit_rv;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-2180   acceleration        81.30        NaN         NaN                 NaN                                                                                        twin_excluded_lit_rv
+TIC 301328232          orbit        93.63       0.20      107.62                2.73                                                  impostor_not_excluded;stellar_mass;stability_not_confirmed

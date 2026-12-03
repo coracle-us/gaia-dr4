@@ -1,0 +1,515 @@
+{
+ "stage": "done",
+ "history": [
+  {
+   "t": "2026-12-02T00:08:16Z",
+   "stage": "polling",
+   "msg": "caffeinate started for 72 h (pid 97293)"
+  },
+  {
+   "t": "2026-12-02T00:08:27Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #1"
+  },
+  {
+   "t": "2026-12-02T00:18:29Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #2"
+  },
+  {
+   "t": "2026-12-02T00:28:31Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #3"
+  },
+  {
+   "t": "2026-12-02T00:38:33Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #4"
+  },
+  {
+   "t": "2026-12-02T00:48:35Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #5"
+  },
+  {
+   "t": "2026-12-02T00:58:37Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #6"
+  },
+  {
+   "t": "2026-12-02T01:08:40Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #7"
+  },
+  {
+   "t": "2026-12-02T01:18:42Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #8"
+  },
+  {
+   "t": "2026-12-02T01:28:44Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #9"
+  },
+  {
+   "t": "2026-12-02T01:38:46Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #10"
+  },
+  {
+   "t": "2026-12-02T01:48:48Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #11"
+  },
+  {
+   "t": "2026-12-02T01:58:50Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #12"
+  },
+  {
+   "t": "2026-12-02T02:08:52Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #13"
+  },
+  {
+   "t": "2026-12-02T02:18:54Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #14"
+  },
+  {
+   "t": "2026-12-02T02:28:57Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #15"
+  },
+  {
+   "t": "2026-12-02T02:38:58Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #16"
+  },
+  {
+   "t": "2026-12-02T02:49:04Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #17"
+  },
+  {
+   "t": "2026-12-02T02:59:06Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #18"
+  },
+  {
+   "t": "2026-12-02T03:09:07Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #19"
+  },
+  {
+   "t": "2026-12-02T03:19:09Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #20"
+  },
+  {
+   "t": "2026-12-02T03:29:11Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #21"
+  },
+  {
+   "t": "2026-12-02T03:39:12Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #22"
+  },
+  {
+   "t": "2026-12-02T03:49:15Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #23"
+  },
+  {
+   "t": "2026-12-02T03:59:17Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #24"
+  },
+  {
+   "t": "2026-12-02T04:09:19Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #25"
+  },
+  {
+   "t": "2026-12-02T04:19:21Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #26"
+  },
+  {
+   "t": "2026-12-02T04:29:23Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #27"
+  },
+  {
+   "t": "2026-12-02T04:39:25Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #28"
+  },
+  {
+   "t": "2026-12-02T04:49:27Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #29"
+  },
+  {
+   "t": "2026-12-02T04:59:28Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #30"
+  },
+  {
+   "t": "2026-12-02T05:09:31Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #31"
+  },
+  {
+   "t": "2026-12-02T05:19:33Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #32"
+  },
+  {
+   "t": "2026-12-02T05:29:34Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #33"
+  },
+  {
+   "t": "2026-12-02T05:39:36Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #34"
+  },
+  {
+   "t": "2026-12-02T05:49:38Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #35"
+  },
+  {
+   "t": "2026-12-02T05:59:40Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #36"
+  },
+  {
+   "t": "2026-12-02T06:09:41Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #37"
+  },
+  {
+   "t": "2026-12-02T06:19:43Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #38"
+  },
+  {
+   "t": "2026-12-02T06:29:45Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #39"
+  },
+  {
+   "t": "2026-12-02T06:39:47Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #40"
+  },
+  {
+   "t": "2026-12-02T06:49:48Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #41"
+  },
+  {
+   "t": "2026-12-02T06:59:50Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #42"
+  },
+  {
+   "t": "2026-12-02T07:09:52Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #43"
+  },
+  {
+   "t": "2026-12-02T07:19:54Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #44"
+  },
+  {
+   "t": "2026-12-02T07:29:55Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #45"
+  },
+  {
+   "t": "2026-12-02T07:39:57Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #46"
+  },
+  {
+   "t": "2026-12-02T07:49:59Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #47"
+  },
+  {
+   "t": "2026-12-02T08:00:02Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #48"
+  },
+  {
+   "t": "2026-12-02T08:10:04Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #49"
+  },
+  {
+   "t": "2026-12-02T08:20:06Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #50"
+  },
+  {
+   "t": "2026-12-02T08:30:08Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #51"
+  },
+  {
+   "t": "2026-12-02T08:40:10Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #52"
+  },
+  {
+   "t": "2026-12-02T08:50:11Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #53"
+  },
+  {
+   "t": "2026-12-02T09:00:13Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #54"
+  },
+  {
+   "t": "2026-12-02T09:10:15Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #55"
+  },
+  {
+   "t": "2026-12-02T09:20:17Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #56"
+  },
+  {
+   "t": "2026-12-02T09:30:19Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #57"
+  },
+  {
+   "t": "2026-12-02T09:40:23Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #58"
+  },
+  {
+   "t": "2026-12-02T09:50:25Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #59"
+  },
+  {
+   "t": "2026-12-02T10:00:27Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #60"
+  },
+  {
+   "t": "2026-12-02T10:10:29Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #61"
+  },
+  {
+   "t": "2026-12-02T10:20:31Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #62"
+  },
+  {
+   "t": "2026-12-02T10:30:33Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #63"
+  },
+  {
+   "t": "2026-12-02T10:40:34Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #64"
+  },
+  {
+   "t": "2026-12-02T10:50:36Z",
+   "stage": "polling",
+   "msg": "no gaiadr4 tables yet (non-TAP reply (text/html; charset=UTF-8): archive placeholder page?); poll #65"
+  },
+  {
+   "t": "2026-12-02T11:00:37Z",
+   "stage": "probing",
+   "msg": "DR4 visible in TAP: 120 tables (results/dr4_watch/tap_tables.txt)"
+  },
+  {
+   "t": "2026-12-02T11:00:59Z",
+   "stage": "probing",
+   "msg": "DataLink probe failed (#1): 'Gaia DR4': unclosed <ssl.SSLSocket fd=4, family=2, type=1, proto=0, laddr=('192.168.1.75', 61128), raddr=('193.147.152.106', 443)>; batch of 1 failed after 2 attempts: Error 503:\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nrequest due to maintenance downtime or capacity\nproblem"
+  },
+  {
+   "t": "2026-12-02T11:11:28Z",
+   "stage": "probing",
+   "msg": "DataLink probe failed (#2): 'Gaia DR4': unclosed <ssl.SSLSocket fd=5, family=2, type=1, proto=0, laddr=('192.168.1.75', 61190), raddr=('193.147.152.106', 443)>; batch of 1 failed after 2 attempts: Error 500:\nThe 'RAW' data structure has been deprecated - use 'DATAMODEL_GAIA' instead\n\nCannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-1d34a419-ee41-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH"
+  },
+  {
+   "t": "2026-12-02T14:18:38Z",
+   "stage": "probing",
+   "msg": "DataLink probe failed (#3): 'Gaia DR4': unclosed <ssl.SSLSocket fd=5, family=2, type=1, proto=0, laddr=('192.168.56.134', 63182), raddr=('193.147.152.106', 443)>; batch of 1 failed after 2 attempts: Error 500:\nThe 'RAW' data structure has been deprecated - use 'DATAMODEL_GAIA' instead\n\nCannot process request: 'https://gea.esac.esa.int/data-server/data' (req: Reqid: anonymous-326f46b2-ee5b-11f1-828e-3cfdfe8b0770, retrieval access: DIRECT, retrieval type: EPOCH"
+  },
+  {
+   "t": "2026-12-02T14:20:43Z",
+   "stage": "probing",
+   "msg": "DataLink probe failed (#4): 'Gaia DR4': unclosed <ssl.SSLSocket fd=5, family=2, type=1, proto=0, laddr=('192.168.56.134', 63217), raddr=('193.147.152.106', 443)>; batch of 1 failed after 2 attempts: [Errno 54] Connection reset by peer"
+  },
+  {
+   "t": "2026-12-02T14:22:45Z",
+   "stage": "probing",
+   "msg": "Gaia-4 sanity OK: {'classification': 'orbit', 'period_d': 579.0, 'mass_mj': 10.987820045105371, 'dlnl2_orbit': np.float64(252.4835318081864), 'n_obs': 824, 'model': '6p'}"
+  },
+  {
+   "t": "2026-12-02T14:22:45Z",
+   "stage": "main_running",
+   "msg": "main run launched (#1, pid 27830): /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4"
+  },
+  {
+   "t": "2026-12-02T14:50:13Z",
+   "stage": "main_running",
+   "msg": "main run ended without a run_summary.json; relaunching (resumes)"
+  },
+  {
+   "t": "2026-12-02T14:50:13Z",
+   "stage": "main_running",
+   "msg": "main run launched (#2, pid 30562): /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4"
+  },
+  {
+   "t": "2026-12-03T03:23:30Z",
+   "stage": "main_running",
+   "msg": "main run ended without a run_summary.json; relaunching (resumes)"
+  },
+  {
+   "t": "2026-12-03T03:23:30Z",
+   "stage": "main_running",
+   "msg": "main run launched (#3, pid 75106): /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4"
+  },
+  {
+   "t": "2026-12-03T07:43:35Z",
+   "stage": "main_running",
+   "msg": "main run ended without a run_summary.json; relaunching (resumes)"
+  },
+  {
+   "t": "2026-12-03T07:43:35Z",
+   "stage": "main_running",
+   "msg": "main run launched (#4, pid 9481): /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4"
+  },
+  {
+   "t": "2026-12-03T10:23:38Z",
+   "stage": "main_running",
+   "msg": "main run ended without a run_summary.json; relaunching (resumes)"
+  },
+  {
+   "t": "2026-12-03T10:23:38Z",
+   "stage": "main_running",
+   "msg": "main run launched (#5, pid 20781): /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/bin/python scripts/release_day.py --source datalink --out /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/results/dr4 --procs 16 --raw-dir /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4"
+  },
+  {
+   "t": "2026-12-03T10:33:38Z",
+   "stage": "main_running",
+   "msg": "ATTENTION: 27 hosts still have no epoch data after 5 launches"
+  },
+  {
+   "t": "2026-12-03T10:33:38Z",
+   "stage": "main_running",
+   "msg": "main run done: 760 fitted, 27 missing, 0 errors, {'none': 684, 'acceleration': 40, 'orbit': 36}"
+  },
+  {
+   "t": "2026-12-03T10:33:38Z",
+   "stage": "post_running",
+   "msg": "post-run chain launched (pid 21529)"
+  },
+  {
+   "t": "2026-12-03T10:43:39Z",
+   "stage": "post_running",
+   "msg": "ATTENTION: post-run steps failed: ['calibrate_null_real'] (results/dr4_watch/post.log)"
+  },
+  {
+   "t": "2026-12-03T10:43:39Z",
+   "stage": "done",
+   "msg": "automatic part finished; vetting is next (docs/RELEASE_DAY.md)"
+  }
+ ],
+ "caffeinate_pid": 97293,
+ "message": "automatic part finished; vetting is next (docs/RELEASE_DAY.md)",
+ "polls": 65,
+ "last_tick": "2026-12-03T10:43:39Z",
+ "procs": 16,
+ "n_tap_tables": 120,
+ "probe_failures": 4,
+ "probe": {
+  "release": "Gaia DR4",
+  "columns": [
+   "solution_id",
+   "source_id",
+   "transit_id",
+   "ra0",
+   "dec0",
+   "agis_source_excess_noise",
+   "obs_time_tcb",
+   "obs_time_bary_corr",
+   "scan_pos_angle",
+   "zeta",
+   "parallax_factor_al",
+   "parallax_factor_ac",
+   "colour_factor_al",
+   "colour_factor_ac",
+   "nu_eff_used_in_astrometry",
+   "nu_eff_error",
+   "centroid_pos_al",
+   "centroid_pos_ac",
+   "calculated_pos_ac",
+   "centroid_pos_error_al",
+   "centroid_pos_error_ac",
+   "used_by_agis_al",
+   "used_by_agis_ac",
+   "transit_acq_flags",
+   "transit_proc_flags",
+   "ccd_proc_flags",
+   "multipeak",
+   "blended",
+   "ipd_error_al",
+   "ipd_error_ac",
+   "g_mag",
+   "g_class",
+   "gates",
+   "source_dist_to_last_ci",
+   "ac_rate",
+   "sub_pixel_coord",
+   "mu"
+  ],
+  "classification": "orbit",
+  "period_d": 579.0,
+  "mass_mj": 10.987820045105371,
+  "dlnl2_orbit": 252.4835318081864,
+  "n_obs": 824,
+  "model": "6p"
+ },
+ "main_launches": 5,
+ "main_started": "2026-12-03T10:23:38Z",
+ "main_pid": 20781,
+ "main_summary": {
+  "n_hosts": 787,
+  "n_fitted": 760,
+  "n_missing": 27,
+  "n_errors": 0,
+  "classifications": {
+   "none": 684,
+   "acceleration": 40,
+   "orbit": 36
+  }
+ },
+ "attention": [
+  "27 hosts still have no epoch data after 5 launches",
+  "post-run steps failed: ['calibrate_null_real'] (results/dr4_watch/post.log)"
+ ],
+ "post_pid": 21529,
+ "post": {
+  "calibrate_null_real": 1,
+  "population_analysis": 0,
+  "make_table": 0,
+  "dashboard": 0
+ }
+}

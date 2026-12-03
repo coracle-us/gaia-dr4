@@ -61,3 +61,9 @@ These come from `results/dr4/progress.jsonl` crossed with the DPAC tables. Nothi
   - ASOI-02222 is perspective acceleration. Van Maanen 2 is not reproduced.
   - It reports two optimiser bugs in shared code (`search_orbit_ml` Powell refinement, `fit_noise` stalling at s = 0) for the main session to fix.
 - **RV-audit session:** still gated on the null-calibration re-run.
+
+## 09:10 ET: interim real-data null (100 controls; `results/dr4_overnight/interim_null_controls.csv`)
+- **0 of 100 controls cross any simulated threshold.** Orbit dlnl2 quantiles: 50% 14.1, 90% 22.2, 99% 36.1. That matches the simulated null.
+- **But those 100 are all bright (G 7.5–11.3):** `data/control_stars.csv` is bright-first. Among hosts selected like the controls (RUWE < 1.1, no DPAC NSS, 574 hosts), 7 are flagged as orbits. Six of those sit in the 47 d / 91–96 d clusters, all at G 10.9–13.9.
+  - So the clustered signal could be a faint-star effect that the controls haven't sampled yet.
+- **Restarted the null run** (pid 50305) to download controls in random order (fixed seed), so a partial download is a fair G and sky sample. The final set is unchanged. Uncommitted change in `scripts/calibrate_null_real.py`.

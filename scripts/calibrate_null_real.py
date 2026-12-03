@@ -176,7 +176,9 @@ def main(argv=None) -> None:
     src = DataLinkSource(cfg["data_release"], ROOT / "data/raw/dr4/control_epoch_astrometry",
                          retrieval_type=cfg["retrieval_type"], data_structure=cfg["data_structure"],
                          batch_size=cfg["batch_size"], retries=cfg["retries"], backoff_s=cfg["backoff_s"])
-    tables = src.fetch(ctl.source_id.tolist())
+    # fetch in random order (fixed seed): a partial download is then a fair sample in G and sky
+    # (data/control_stars.csv is bright-first); the final null set is the same either way
+    tables = src.fetch(ctl.sample(frac=1, random_state=0).source_id.tolist())
     jobs = [(int(r.source_id), tables[int(r.source_id)], r.phot_g_mean_mag, cfg["model"])
             for r in ctl.itertuples() if int(r.source_id) in tables]
     with Pool(args.procs) as pool:

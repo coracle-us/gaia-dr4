@@ -173,7 +173,9 @@ def dpac_and_rv_vetting(hosts: pd.DataFrame, cfg: dict, source: str, raw_root: P
         rv_hosts = hosts[hosts["epoch_rv_expected"].astype(bool)]
         rv_ids = rv_hosts["dr4_source_id"].astype(int).tolist()
         raw = raw_root / "epoch_rv"
-        if source == "datalink":
+        # "rv_fetch": "cache" defers the epoch-RV download (3 Dec: ESA's data server failed every
+        # EPOCH_PARAMETERS_RVS_SINGLE batch for hours); vet with what is cached, re-run later.
+        if source == "datalink" and cfg.get("rv_fetch", "datalink") == "datalink":
             from companions.archive import DataLinkSource
             rv_tables = DataLinkSource(cfg["data_release"], raw, retrieval_type=cfg["rv_retrieval_type"],
                                        data_structure=cfg["data_structure"], batch_size=cfg["batch_size"],

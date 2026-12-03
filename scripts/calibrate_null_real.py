@@ -82,9 +82,18 @@ def query_candidates(hosts: pd.DataFrame, ccfg: dict, cache_dir: Path, table: st
     return pd.concat(parts, ignore_index=True).drop_duplicates("source_id")
 
 
+CHECKS = ROOT / "data/raw/dr4/control_checks"     # optional pre-fetched TAP results (raw downloads)
+
+
 def drop_non_single(cand: pd.DataFrame, ccfg: dict) -> pd.DataFrame:
+    """Drop controls with a DR4 NSS solution or DR4 RUWE >= max_ruwe. Reads CHECKS/<table>.csv and
+    CHECKS/ruwe_dr4.csv when present (e.g. fetched from a logged-in archive session while
+    anonymous TAP answers 429), else queries TAP."""
     from astroquery.gaia import Gaia
     for table in ccfg.get("nss_tables", []):                         # drop known non-single stars
+        if (CHECKS / f"{table}.csv").exists():
+            cand = cand[~cand.source_id.isin(pd.read_csv(CHECKS / f"{table}.csv").source_id)]
+            continue
         ids = cand.source_id.tolist()
         nss = []
         for i in range(0, len(ids), 500):
@@ -92,6 +101,10 @@ def drop_non_single(cand: pd.DataFrame, ccfg: dict) -> pd.DataFrame:
             nss.append(Gaia.launch_job(f"select source_id from {table} where source_id in ({id_list})")
                        .get_results().to_pandas())
         cand = cand[~cand.source_id.isin(pd.concat(nss).source_id)]
+    if (CHECKS / "ruwe_dr4.csv").exists():
+        cand = cand.merge(pd.read_csv(CHECKS / "ruwe_dr4.csv")[["source_id", "ruwe_dr4"]],
+                          on="source_id", how="inner")
+        return cand[cand.ruwe_dr4 < ccfg["max_ruwe"]]
     ids = cand.source_id.tolist()                                     # re-check RUWE in DR4
     ruwe = []
     for i in range(0, len(ids), 500):

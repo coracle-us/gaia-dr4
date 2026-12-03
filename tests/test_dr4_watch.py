@@ -81,3 +81,20 @@ def test_stall_watchdog_leaves_active_or_fitting_runs(tmp_path, monkeypatch):
     w2, killed2, _ = _stall_watch(tmp_path / "b", monkeypatch, age_min=500)
     w2.check_stall("fit")                        # fitting writes no cache files
     assert killed == [] and killed2 == []
+
+
+def test_stall_watchdog_kills_hung_fit(tmp_path, monkeypatch):
+    import os
+    import time
+    w, killed, logs = _stall_watch(tmp_path, monkeypatch, age_min=10)
+    out = tmp_path / "out"
+    out.mkdir()
+    prog = out / "progress.jsonl"
+    prog.write_text("{}\n")
+    w.ac["out"] = "out"
+    w.check_stall("fit")                          # progress 0 min old: fine
+    assert killed == []
+    t = time.time() - 90 * 60
+    os.utime(prog, (t, t))
+    w.check_stall("fit")                          # no fit progress for 90 min: kill
+    assert killed == [(424242, 15)] and "no fit progress" in logs[0]

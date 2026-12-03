@@ -356,20 +356,37 @@ class Watch:
         self.log(f"post-run chain launched (pid {self.s['post_pid']})", stage="post_running")
 
     def check_stall(self, stage):
-        """A DataLink read can hang forever on a dead connection (2 Dec: 5 h at 0% CPU). During the
-        fetch stage, kill the main run when no file in the epoch cache has changed for
-        stall_minutes; the next tick relaunches it, which resumes from the manifest."""
-        if stage != "fetch":
+        """Kill a hung main run; the next tick relaunches it.
+        fetch: a DataLink read can hang forever on a dead connection (2 Dec: 5 h at 0% CPU); stalled
+        when no file in the epoch cache has changed for stall_minutes (relaunch resumes from the
+        manifest). fit: a multiprocessing.Pool worker that dies loses its job and imap never returns
+        (3 Dec: 744/760 hosts, 0% CPU); stalled when progress.jsonl has not grown for
+        fit_stall_minutes (relaunch refits from the local cache)."""
+        if stage == "fetch":
+            minutes = float(self.ac.get("stall_minutes", 60))
+            files = [f for f in (ROOT / self.ac["raw_dir"] / "epoch_astrometry").glob("*") if f.is_file()]
+            what = "download"
+        elif stage == "fit" and self.ac.get("out"):
+            minutes = float(self.ac.get("fit_stall_minutes", 60))
+            files = [f for f in [ROOT / self.ac["out"] / "progress.jsonl"] if f.is_file()]
+            if not files:
+                return
+            what = "fit"
+        else:
             return
-        stall_s = 60 * float(self.ac.get("stall_minutes", 60))
-        cache = ROOT / self.ac["raw_dir"] / "epoch_astrometry"
         started = dt.datetime.fromisoformat(self.s["main_started"].replace("Z", "+00:00")).timestamp()
-        last = max([started] + [f.stat().st_mtime for f in cache.glob("*") if f.is_file()])
+        last = max([started] + [f.stat().st_mtime for f in files])
         idle = dt.datetime.now(dt.timezone.utc).timestamp() - last
-        if idle > stall_s:
-            self.log(f"main run stalled: no download progress for {idle / 60:.0f} min; "
-                     f"stopping pid {self.s['main_pid']} (next tick relaunches)")
-            os.kill(int(self.s["main_pid"]), 15)
+        if idle > 60 * minutes:
+            pid = int(self.s["main_pid"])
+            self.log(f"main run stalled: no {what} progress for {idle / 60:.0f} min; "
+                     f"stopping pid {pid} and its workers (next tick relaunches)")
+            kids = subprocess.run(["pgrep", "-P", str(pid)], capture_output=True, text=True).stdout.split()
+            for p in [pid] + [int(k) for k in kids]:
+                try:
+                    os.kill(p, 15)
+                except ProcessLookupError:
+                    pass
 
     def watch_post(self):
         if alive(self.s.get("post_pid")):

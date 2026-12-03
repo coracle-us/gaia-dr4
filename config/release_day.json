@@ -29,6 +29,8 @@
     "max_ruwe": 1.1
   },
   "rv_retrieval_type": "EPOCH_PARAMETERS_RVS_SINGLE",
+  "rv_fetch": "cache",
+  "_rv_fetch_comment": "datalink | cache. cache (3 Dec 05:20 ET): ESA data server out of DB connections, every epoch-RV batch failing; vet with cached RVs, fetch later and re-run --source cache.",
   "dpac_tables": [
     "gaiadr4.nss_two_body_orbit",
     "gaiadr4.nss_acceleration_astro",
@@ -61,6 +63,7 @@
     "probe_failures_before_alert": 12,
     "max_launches": 10,
     "stall_minutes": 60,
+    "fit_stall_minutes": 60,
     "max_missing_frac": 0.05,
     "keep_awake_hours": 72,
     "state_dir": "results/dr4_watch",

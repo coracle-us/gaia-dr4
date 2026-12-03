@@ -1,7 +1,7 @@
 """Fetch DR4 epoch astrometry for hosts whose DR3 source_id returned no DR4 data.
 
 Input: a gaiadr4.dr3_neighbourhood extract (CSV) for those DR3 ids. Each DR3 id is mapped to
-the DR4 source with the smallest angular distance; a second DR4 source within --split-arcsec is
+its probable_match DR4 source (else the nearest); a second DR4 source within --split-arcsec is
 reported (a DR3 source split in DR4, e.g. an unresolved binary) and fetched too, but only the
 primary match is the host. Writes:
   <raw>/epoch_astrometry_remapped/   DataLink zips + manifest.json (separate from the main run's cache)
@@ -28,11 +28,15 @@ def build_map(nb: pd.DataFrame, split_arcsec: float) -> pd.DataFrame:
     dr3 = next(c for c in nb.columns if c.startswith("dr3_source_id"))
     dr4 = next(c for c in nb.columns if c in ("dr4_source_id", "source_id"))
     nb = nb.rename(columns={dr3: "dr3_source_id", dr4: "dr4_source_id"})
-    nb = nb.sort_values(["dr3_source_id", "angular_distance"])
+    # host = DPAC's probable_match when given, else the nearest DR4 source
+    pm = nb["probable_match"].astype(str).str.lower().eq("true") if "probable_match" in nb else False
+    nb["_pm"] = ~pd.Series(pm, index=nb.index).astype(bool)
+    nb = nb.sort_values(["dr3_source_id", "_pm", "angular_distance"]).drop(columns="_pm")
     nb["rank"] = nb.groupby("dr3_source_id").cumcount()
     # angular_distance is in mas in the DR3 neighbourhood tables
     keep = (nb["rank"] == 0) | (nb["angular_distance"] <= split_arcsec * 1e3)
-    cols = ["dr3_source_id", "dr4_source_id", "angular_distance", "magnitude_difference", "rank"]
+    cols = ["dr3_source_id", "dr4_source_id", "angular_distance", "magnitude_difference",
+            "probable_match", "rank"]
     return nb.loc[keep, [c for c in cols if c in nb.columns]].reset_index(drop=True)
 
 

@@ -1,0 +1,23 @@
+{
+ "started": "2026-12-03T00:13:11",
+ "source": "cache",
+ "n_hosts": 39,
+ "git_commit": "5f1bba4a8b0df12c399367a72de3e0226cfdcb23",
+ "thresholds": {
+  "orbit": 42.57,
+  "acc7": 21.67,
+  "acc9": 27.08
+ },
+ "stage": "done",
+ "fetch_manifest": null,
+ "updated": "2026-12-03T00:14:27",
+ "n_jobs": 35,
+ "n_done": 35,
+ "n_fetched": 35,
+ "fit_started": "2026-12-03T00:13:12",
+ "seconds": {
+  "fetch": 0.6250209808349609,
+  "fit": 75.13850903511047,
+  "total": 76.88973093032837
+ }
+}

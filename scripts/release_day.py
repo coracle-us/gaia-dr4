@@ -66,7 +66,9 @@ def build_hosts(limit: int | None = None) -> pd.DataFrame:
     tg = tg.sort_values("pl_orbper").drop_duplicates("hostname")          # innermost giant
     inner = load_inner_inclinations()[["pl_name", "pl_orbincl", "pl_tranmid", "pl_rvamp"]]
     tg = tg.merge(inner, on="pl_name", how="left")
-    sens = pd.read_csv(ROOT / "results/target_sensitivity.csv", dtype={"source_id": "Int64"})
+    # m50/m90 limits must come from the same thresholds the run classifies with
+    sens_file = json.loads(CONFIG.read_text()).get("sensitivity_file", "results/target_sensitivity.csv")
+    sens = pd.read_csv(ROOT / sens_file, dtype={"source_id": "Int64"})
     lim_cols = [c for c in sens.columns if c.startswith(("m50_", "m90_"))]
     tg = tg.merge(sens[["hostname"] + lim_cols], on="hostname", how="left")
     vet = pd.read_csv(ROOT / "results/impostor_vetting.csv")[["hostname", "lit_rv_followup"]]

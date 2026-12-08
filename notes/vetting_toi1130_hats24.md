@@ -82,6 +82,11 @@ Both came out of the release-day run (`results/dr4/results.csv`) as "orbit" dete
 2. ~~Joint astrometry + RV fit with the Korth+2023 RVs~~ done: consistent, tension 0.7 (4.0 with activity terms).
    - Still open: add the 2024 CHEOPS-paper RVs (if new) and any later RVs.
    - Prediction: K ≈ 84 m/s with P ≈ 2.6 yr, so a few RVs spread over one season would confirm or kill this outright.
-3. The real-data null at G ≈ 11 (the control download is running).
+3. ~~The real-data null~~ done 3 Dec 13:27 ET: `scripts/calibrate_null_real.py` on 875 DR4 control stars (RUWE < 1.1, no NSS, near the hosts in G and sky), giving `results/calibration_null_real.csv` and `results/thresholds_real.csv`.
+   - Orbit thresholds: 39.1 / 60.1 / 81.0 at FAP 1e-2 / 1e-3 / 1e-4 per star (exponential-tail fit). The simulated null gave 28.8 / 35.1 / 42.6, so real data have a heavier tail.
+   - TOI-1130's dlnl2 = 72.6 corresponds to a per-star FAP of about 2.5e-4. Over 787 hosts, that means about an 18% chance that at least one host reaches it by noise alone. **The astrometry alone is not decisive.** The independent RV trend is what carries the case.
+   - The 163 controls with G = 10.4–11.4 (TOI-1130 is at 10.9) have a maximum of 39.8, and none come near 72.6.
+   - These thresholds are conservative: some "single" controls host real companions.
+   - **Adopted 8 Dec 2026** (`results/dr4_realnull/README.md`). At the new orbit threshold of 81.0, TOI-1130 is classified "none" and no longer counts as a population detection. It stays a vetting candidate because of the RV trend, and new RVs (K ≈ 84 m/s predicted) would settle it. One control (Gaia DR4 2126818743574969472, G = 14.4) reaches 101.
 4. Check the DR4 epoch RVs (G_RVS ≈ 10; K ≈ 90 m/s is below Gaia's RV precision, so they can only exclude a stellar companion).
 5. Literature: confirm no 2025–2026 detection of TOI-1130 d. A quick search found none.

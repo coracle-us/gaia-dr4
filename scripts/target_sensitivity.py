@@ -1,8 +1,8 @@
 """Per-host DR4 sensitivity from the injection-recovery calibration.
 
-Inputs : results/injection_recovery.csv, results/thresholds.csv, data/targets.csv,
+Inputs : results/injection_recovery.csv, results/thresholds.csv (or --thresholds), data/targets.csv,
          gaiascanlaw grid (companions.scanlaw) for each host's predicted DR4 transits
-Output : results/target_sensitivity.csv, results/completeness_models.csv (logistic parameters per
+Output : results/target_sensitivity{tag}.csv, results/completeness_models{tag}.csv (logistic parameters per
          period bin and geometry, used by companions.population); summary printed.
 Method : for each period bin and geometry, fit a logistic detection probability
          p(detect) = 1 / (1 + exp(-k (ln dchi2_exp - ln d50)))
@@ -55,9 +55,15 @@ def mass_for_a0(a0, period, mstar, plx):
     return np.sqrt(lo * hi)
 
 
-def main() -> None:
-    thr = pd.read_csv(RES / "thresholds.csv")
-    t_orb = float(thr[(thr.statistic == "dlnl2_orbit") & (thr.fap_per_star == 1e-4)].threshold.iloc[0])
+def main(argv=None) -> None:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--thresholds", type=Path, default=RES / "thresholds.csv",
+                    help="e.g. results/thresholds_real.csv (real-data control-star null)")
+    ap.add_argument("--tag", default="", help="output suffix, e.g. _real -> completeness_models_real.csv")
+    args = ap.parse_args(argv)
+    thr = pd.read_csv(args.thresholds)
+    t_orb = float(thr[(thr.statistic == "dlnl2_orbit") & np.isclose(thr.fap_per_star, 1e-4)].threshold.iloc[0])
     inj = pd.read_csv(RES / "injection_recovery.csv")
     inj["det"] = (inj.dlnl2_orbit > t_orb).astype(float)
     models, rows = {}, []
@@ -70,7 +76,7 @@ def main() -> None:
                 models[(plo, phi)] = (k, ln_d50)
             print(f"{'aligned' if aligned else 'isotropic'}, P {plo}-{phi} yr: n = {len(s)}, "
                   f"d50 = {np.exp(ln_d50):.0f}, d90 = {np.exp(ln_d50 + np.log(9) / k):.0f}, k = {k:.2f}")
-    pd.DataFrame(rows).to_csv(RES / "completeness_models.csv", index=False, float_format="%.5g")
+    pd.DataFrame(rows).to_csv(RES / f"completeness_models{args.tag}.csv", index=False, float_format="%.5g")
 
     sl = ScanLaw.load()
     hosts = (pd.read_csv(ROOT / "data" / "targets.csv", dtype={"source_id": "Int64"})
@@ -92,7 +98,7 @@ def main() -> None:
                 out[f"{tag}_mj_P{p_eval:g}"] = mass_for_a0(a0_req, p_eval, mstar, plx)
         rows.append(out)
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "target_sensitivity.csv", index=False, float_format="%.4g")
+    df.to_csv(RES / f"target_sensitivity{args.tag}.csv", index=False, float_format="%.4g")
     print(f"\n{len(df)} hosts; aligned companions, detection at FAP 1e-4/star (dlnl2 > {t_orb:.1f})")
     for p in P_EVAL:
         m = df[f"m50_mj_P{p:g}"]

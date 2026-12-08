@@ -57,3 +57,22 @@ problems. Please try again later.</p>
 
 INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T131953.648831.zip file [astroquery.gaia.core]
 INFO: DataLink products will be stored in the /Users/mcbee/Documents/GitHub/coracle/gaia-dr4/data/raw/dr4/control_epoch_astrometry/datalink_output_20261203T140020.524719.zip file [astroquery.gaia.core]
+=== rerun Thu Dec  3 13:24:40 EST 2026 with all 875 controls cached ===
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261203T130912.621201.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261203T131953.648831.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261203T140020.524719.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/.venv/lib/python3.14/site-packages/scipy/optimize/_lbfgsb_py.py:501: RuntimeWarning: divide by zero encountered in divide
+  self.rho = 1 / np.einsum('ij,ij->i', sk, yk)
+  statistic  fap_per_star  threshold_real   method  n_null  threshold_sim
+dlnl2_orbit        0.0100       39.102767 exp-tail     875          28.79
+dlnl2_orbit        0.0010       60.071602 exp-tail     875          35.10
+dlnl2_orbit        0.0001       81.040438 exp-tail     875          42.57
+ dlnl2_acc7        0.0100       19.392501 exp-tail     875          10.80
+ dlnl2_acc7        0.0010       35.426136 exp-tail     875          16.42
+ dlnl2_acc7        0.0001       51.459771 exp-tail     875          21.67
+ dlnl2_acc9        0.0100       23.559421 exp-tail     875          14.97
+ dlnl2_acc9        0.0010       40.874920 exp-tail     875          20.80
+ dlnl2_acc9        0.0001       58.190420 exp-tail     875          27.08

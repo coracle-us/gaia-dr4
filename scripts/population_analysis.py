@@ -43,10 +43,13 @@ def main(argv=None) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("results", type=Path)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--completeness", type=Path, default=ROOT / "results/completeness_models.csv",
+                    help="must match the thresholds the results were classified with "
+                         "(results/completeness_models_real.csv for results/thresholds_real.csv)")
     args = ap.parse_args(argv)
     res = pd.read_csv(args.results)
     res = res[res.status == "fitted"].copy()
-    model = CompletenessModel.from_csv(ROOT / "results/completeness_models.csv")
+    model = CompletenessModel.from_csv(args.completeness)
     res["detected"] = res.apply(is_detection, axis=1)
     for geom in ("aligned", "isotropic"):
         res[f"completeness_{geom}"] = [

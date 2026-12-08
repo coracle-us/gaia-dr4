@@ -1,0 +1,39 @@
+/Users/mcbee/Documents/GitHub/coracle/gaia-dr4/companions/archive.py:61: UserWarning: skipping unreadable zip datalink_output_20261202T222008.145190.zip: File is not a zip file
+  warnings.warn(f"skipping unreadable zip {zpath.name}: {err}")
+WARNING: DPAC NSS cross-match failed: 'nss_solution_type'
+{"source": "cache", "n_hosts": 787, "n_fitted": 760, "n_missing": 27, "n_errors": 0, "classifications": {"none": 726, "orbit": 20, "acceleration": 14}, "seconds": {"fetch": 12.61154294013977, "fit": 231.5375418663025, "total": 246.7911479473114}}
+     hostname classification  dlnl2_orbit  period_yr     mass_mj  min_mutual_inc_deg                                                                                       flags
+     WASP-135          orbit        88.39       0.13      493.56                1.38             twin_excluded_lit_rv;stellar_mass;high_e_check;marginal;stability_not_confirmed
+      Qatar-9   acceleration        64.19        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     HAT-P-53          orbit        88.15       0.25      899.69                2.09 impostor_not_excluded;stellar_companion_check;stellar_mass;marginal;stability_not_confirmed
+     TOI-4504          orbit        87.15       0.13      241.57                3.56                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed
+      WASP-81          orbit       179.11       3.39       72.23               16.94                              impostor_not_excluded;brown_dwarf_mass;stability_not_confirmed
+   TOI-5688 A          orbit        85.88       0.13      448.81               24.72                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed
+       Gaia-1          orbit        83.19       0.13      654.98                2.51                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed
+      WASP-89          orbit        85.63       0.25      125.76                0.33                          twin_excluded_lit_rv;stellar_mass;marginal;stability_not_confirmed
+     TOI-4201   acceleration       132.86        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     TOI-2981          orbit        95.71       0.17     1610.67                7.11            impostor_not_excluded;stellar_mass;high_e_check;marginal;stability_not_confirmed
+   TOI-5386 A          orbit       162.38       0.25     1055.64               16.48          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+  OGLE-TR-211          orbit       103.32       0.26    88438.50                0.10              impostor_not_excluded;stellar_companion_check;stellar_mass;stability_confirmed
+      TOI-159          orbit        92.61       0.25      975.04                1.60            impostor_not_excluded;stellar_mass;high_e_check;marginal;stability_not_confirmed
+   Kepler-723          orbit       160.04       0.26 12680578.85                1.69          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+     CoRoT-26          orbit       117.42       0.13        0.00                0.39                       impostor_not_excluded;stellar_companion_check;stability_not_confirmed
+ BD-14 3065 A          orbit       331.48       2.81      449.66               51.73          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+      WASP-34   acceleration        92.76        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     TOI-1408   acceleration       143.19        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+      WASP-68   acceleration        94.33        NaN         NaN                 NaN                                                                       impostor_not_excluded
+    HD 118203   acceleration        72.10        NaN         NaN                 NaN                                                twin_excluded_lit_rv;stellar_companion_check
+      TOI-559   acceleration       113.39        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     WASP-132   acceleration       117.80        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+       WASP-8   acceleration       125.95        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     TOI-5027   acceleration       119.82        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+      TOI-677   acceleration       154.62        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+     TOI-2202          orbit       137.12       0.13      373.53               10.36           twin_excluded_lit_rv;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-3362   acceleration        75.35        NaN         NaN                 NaN                                                                       impostor_not_excluded
+      KOI-319          orbit       105.05       0.26      437.11               20.55                     impostor_not_excluded;stellar_mass;high_e_check;stability_not_confirmed
+      TOI-201   acceleration       194.70        NaN         NaN                 NaN                                                twin_excluded_lit_rv;stellar_companion_check
+     KOI-1257          orbit       137.59       0.26  6241798.99               16.27          impostor_not_excluded;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-2537          orbit        83.92       3.86        7.30                7.21                                       twin_excluded_lit_rv;marginal;stability_not_confirmed
+    Kepler-16          orbit       395.16       0.11      195.90                1.11           twin_excluded_lit_rv;stellar_companion_check;stellar_mass;stability_not_confirmed
+     TOI-2180   acceleration        81.30        NaN         NaN                 NaN                                                                        twin_excluded_lit_rv
+TIC 301328232          orbit        93.63       0.20      107.62                2.73                         impostor_not_excluded;stellar_mass;marginal;stability_not_confirmed

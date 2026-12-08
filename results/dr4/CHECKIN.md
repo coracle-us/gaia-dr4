@@ -224,3 +224,14 @@ Epoch-RV rows in `named_rv.csv` all have n = 0 (RVs not fetched), so the RV side
 - Interim real-data null, from the other session (`results/dr4_overnight/MORNING_REPORT.md`, 09:10 ET section; `results/dr4_overnight/interim_null_controls.csv`, 100 controls): 0 of 100 cross a simulated threshold, but all 100 are bright (G 7.5–11.3), so the faint end is untested. Not a substitute for `thresholds_real.csv`.
 - The null re-run is no longer running: `results/dr4_overnight/calibrate_null_real.pid` reads "stopped Thu Dec 3 09:56:06 EST 2026 (logged-in browser fetch takes over)". Commit 52cad1b (09:10 ET) changed it to fetch controls in random order. Another session is active on this, so this check-in did not restart or duplicate it.
 - `results/dr4/manual_vetting.csv` still does not exist. This check-in changed no code, config or thresholds.
+
+## Update 2026-12-03 13:16 ET (18:16 UTC), scheduled check-in
+
+- Run unchanged since the 06:18 section: `results/dr4/results.csv` and `run_summary.json` are still the 05:28 ET files (787 hosts, 760 fitted, 27 without epoch data, 0 errors; 36 orbit, 40 acceleration, 684 none). Candidate lists and vetting to-dos above stand as written. Nothing here is a detection.
+- Watcher: stage `done`, heartbeat 18:15:55 UTC (`results/dr4_watch/heartbeat.txt`), launchd firing. Attention items unchanged (`results/dr4_watch/state.json`): 27 hosts without epoch data after 5 launches; post-run step `calibrate_null_real` failed (TAP `Error 429`, `results/dr4_watch/post.log`).
+- (a) Thresholds: `results/thresholds_real.csv` still does not exist, so there is no comparison with `results/thresholds.csv`. No thresholds were changed. The null re-run is still stopped (`results/dr4_overnight/calibrate_null_real.pid`: "stopped Thu Dec 3 09:56:06 EST 2026 (logged-in browser fetch takes over)"); `data/raw/dr4/control_epoch_astrometry/manifest.json` still lists 5 batches, last written 08:09 ET. This check-in did not restart it.
+- New since the last section, from the other session (commit d4fe809, 12:09 ET; `notes/vetting_toi1130_hats24.md`, `results/vetting/`):
+  - HATS-24 (orbit, P = 1083 d, e = 0.950 at the bound, dlnl2 79.1): rejected there as a noise-model artefact; the period moves between 31 and 183 d across data cuts (`results/vetting/HATS-24_robustness.csv`).
+  - TOI-1130 (orbit, P = 953 d, dlnl2 72.6): stable across cuts, reproduced with exogaia (`results/vetting/TOI-1130_exogaia/`), joint astrometry + RV fit in `results/vetting/TOI-1130_joint.csv`. The note keeps it a candidate, not a claim, until the real-data null exists.
+- `results/dr4/manual_vetting.csv` still does not exist, so neither verdict is recorded where the dashboard reads it (`docs/RELEASE_DAY.md`, "Recording decisions"). The dashboard (`results/dr4/dashboard/index.html`) was last built 05:33 ET.
+- This check-in changed no code, config or thresholds.

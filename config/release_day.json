@@ -15,7 +15,8 @@
     "n_steps": 3000,
     "burn": 1200
   },
-  "thresholds_file": "results/thresholds.csv",
+  "thresholds_file": "results/thresholds_real.csv",
+  "sensitivity_file": "results/target_sensitivity_real.csv",
   "control": {
     "_comment": "Control stars for the real-data null; verify table names on release day.",
     "gaia_source_table": "gaiadr4.gaia_source",
